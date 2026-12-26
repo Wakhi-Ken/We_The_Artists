@@ -110,13 +110,7 @@ For specific platforms:
 * [Firebase Documentation](https://firebase.google.com/docs)
 * [Bloc Package](https://pub.dev/packages/flutter_bloc)
 
----
 
-## Contributing
-
-Feel free to submit issues or pull requests if you find bugs or want to improve the app.
-
----
 
 ## License
 
